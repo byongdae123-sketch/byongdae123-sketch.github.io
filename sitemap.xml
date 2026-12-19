@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://byeongdae-bae.pages.dev/</loc></url>
-<url><loc>https://byeongdae-bae.pages.dev/research.html</loc></url>
-<url><loc>https://byeongdae-bae.pages.dev/publications.html</loc></url>
-<url><loc>https://byeongdae-bae.pages.dev/academic-service.html</loc></url>
-<url><loc>https://byeongdae-bae.pages.dev/cv.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ko/</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ja/</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/research.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ko/research.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ja/research.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/publications.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ko/publications.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ja/publications.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/academic-service.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ko/academic-service.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ja/academic-service.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/cv.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ko/cv.html</loc></url>
+  <url><loc>https://byeongdae-bae.pages.dev/ja/cv.html</loc></url>
 </urlset>
